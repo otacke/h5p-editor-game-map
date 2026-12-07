@@ -281,8 +281,7 @@ export default class MapEditor {
 
         y: yPx * 100 / mapSize.height,
         height: telemetry.height,
-      },
-      });
+      }});
     });
   }
 
