@@ -29,12 +29,12 @@ export default class PreviewOverlay {
 
     const previewLabel = document.createElement('div');
     previewLabel.classList.add('preview-label');
-    previewLabel.innerHTML = this.params.dictionary.get('l10n.preview');
+    previewLabel.innerText = this.params.dictionary.get('l10n.preview');
     previewContent.appendChild(previewLabel);
 
     const previewExplanation = document.createElement('div');
     previewExplanation.classList.add('preview-explanation');
-    previewExplanation.innerHTML = this.params.dictionary.get('l10n.previewExplanation');
+    previewExplanation.innerText = this.params.dictionary.get('l10n.previewExplanation');
     previewContent.appendChild(previewExplanation);
 
     this.cheatOptions = new CheatOptions(
